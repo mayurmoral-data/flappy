@@ -1,0 +1,6 @@
+{
+  "name": "Sky Hopper",
+  "description": "A colorful 2D arcade flying game with selectable difficulty modes, dynamic sky transitions, chiptune music and sound effects, and local high-score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
